@@ -29,3 +29,4 @@ def vers_decimal(texte,cle):
 print(vers_decimal("1011",2)) #Doit repondre 11
 print(vers_decimal("FF",16)) #Doit repondre 255
 print(vers_decimal("777",8)) #Doit repondre 511
+print (vers_decimal("17",8)) #15
